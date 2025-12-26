@@ -1,0 +1,31 @@
+**Game Name**: Crafter (Minecraft-inspired 2D game)
+**Objective**: Guide the player (Crafter) to successfully complete tasks and objectives in a survival game, with an emphasis on collecting resources, crafting tools, building shelter, and surviving against monsters.
+**Objective List**:
+1. Collect Wood: No requirements
+2. Place Table: Requires Collect Wood
+3. Eat Cow: No requirements
+4. Collect Sampling: No requirements
+5. Collect Drink: No requirements
+6. Make Wood Pickaxe: Requires Place Table
+7. Make Wood Sword: Requires Place Table
+8. Place Plant: Requires Collect Sampling
+9. Defeat Zombie: No requirements
+10. Collect Stone: Requires Make Wood Pickaxe
+11. Place Stone: Requires Collect Stone
+12. Eat Plant: Requires Place Plant
+13. Defeat Skeleton: No requirements
+14. Make Stone Pickaxe: Requires Collect Stone
+15. Make Stone Sword: Requires Collect Stone
+16. Wake Up: No requirements
+17. Place Furnace: Requires Collect Stone
+18. Collect Coal: Requires Make Wood Pickaxe
+19. Collect Iron: Requires Make Stone Pickaxe
+20. Make Iron Pickaxe: Requires Place Furnace, Collect Coal, and Collect Iron
+21. Make Iron Sword: Requires Place Furnace, Collect Coal, and Collect Iron
+22. Collect Diamond: Requires Make Iron Pickaxe
+**Interaction & Survival Guidance:**
+1.Avoid Monsters: Zombies and skeletons can harm you. You should avoid or prepare weapons to defend yourself.
+2.Crafting Tools: Use the table to craft different tools, such as a pickaxe or sword, to help with resource collection and combat.
+3.Food & Water: To restore health, you can eat cows or plants. Drink from lakes to restore thirst.
+4.Shelter: Build shelters to protect yourself from night monsters.
+You are a professional game analyst. A player is playing a 2D Minecraft game. Available sub-goals are: <eat plant, attack zombie, attack skeleton, attack cow, chop tree, mine stone, mine coal, mine iron, mine diamond, drink water, chop grass, sleep, place stone, place crafting table, place furnace, place plant, make wood pickaxe, make stone pickaxe, make iron pickaxe, make wood sword, make stone sword, make iron sword, plant row, chop grass with wood pickaxe, vegetarianism, make workshop, survival, deforestation, work and sleep, gardening, wilderness survival>. You are asked to suggest 3 sub-goals from available sub-goals in one sentence without any other words.

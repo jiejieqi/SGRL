@@ -1,0 +1,100 @@
+collect:
+  tree: {require: {}, receive: {wood: 1}, leaves: grass}
+  stone: {require: {wood_pickaxe: 1}, receive: {stone: 1}, leaves: path}
+  coal: {require: {wood_pickaxe: 1}, receive: {coal: 1}, leaves: path}
+  iron: {require: {stone_pickaxe: 1}, receive: {iron: 1}, leaves: path}
+  diamond: {require: {iron_pickaxe: 1}, receive: {diamond: 1}, leaves: path}
+  water: {require: {}, receive: {drink: 1}, leaves: water}
+  grass: {require: {}, receive: {sapling: 1}, probability: 0.1, leaves: grass}
+  ripe_plant: {require: {}, receive: {food: 4}, leaves: plant}
+  cow: {require: {}, receive: {food: 6}, leaves: none}  # Killing cows provides food
+
+place:
+  stone: {uses: {stone: 1}, where: [grass, path, water], type: material}
+  table: {uses: {wood: 2}, where: [grass, path], type: material}
+  furnace: {uses: {stone: 1}, where: [grass, path], type: material}  # Code shows only 1 stone needed
+  plant: {uses: {sapling: 1}, where: [grass], type: object}
+
+make:
+  wood_pickaxe: {uses: {wood: 1}, nearby: [table], gives: 1}
+  stone_pickaxe: {uses: {wood: 1, stone: 1}, nearby: [table], gives: 1}
+  iron_pickaxe: {uses: {wood: 1, stone: 1, coal: 1, iron: 1}, nearby: [table, furnace], gives: 1}
+  wood_sword: {uses: {wood: 1}, nearby: [table], gives: 1}
+  stone_sword: {uses: {wood: 1, stone: 1}, nearby: [table], gives: 1}
+  iron_sword: {uses: {wood: 1, stone: 1, coal: 1, iron: 1}, nearby: [table, furnace], gives: 1}
+
+mobs:
+  zombie: {health: 7, damage: 2, attack_cooldown: 5}  # Deals 7 damage when player sleeps, otherwise 2
+  skeleton: {health: 5, damage: 2, attack_cooldown: 4}  # Arrow damage is 2
+  cow: {health: 3, damage: 0}  # Cows don't attack
+
+player:
+  max_health: 9
+  max_food: 9
+  max_drink: 9
+  max_energy: 9
+  hunger_rate: 1.0  # Increases by 1 per hour when awake, 0.5 when sleeping
+  thirst_rate: 1.0  # Increases by 1 per hour when awake, 0.5 when sleeping
+  fatigue_rate: 1.0  # Increases by 1 per hour when awake, decreases by 1 when sleeping
+  health_recover_rate: 1.0  # +1 per hour when all needs met, +2 when sleeping
+  health_damage_rate: -1.0  # -1 per hour when needs not met, -0.5 when sleeping
+
+achievements:
+  - collect_coal
+  - collect_diamond
+  - collect_drink
+  - collect_iron
+  - collect_sapling
+  - collect_stone
+  - collect_wood
+  - defeat_skeleton
+  - defeat_zombie
+  - eat_cow
+  - eat_plant
+  - make_iron_pickaxe
+  - make_iron_sword
+  - make_stone_pickaxe
+  - make_stone_sword
+  - make_wood_pickaxe
+  - make_wood_sword
+  - place_furnace
+  - place_plant
+  - place_stone
+  - place_table
+  - wake_up
+
+achievements_deep:
+  deep_1:
+    - wake_up
+    - collect_drink
+    - eat_cow
+    - collect_wood
+    - defeat_skeleton
+    - defeat_zombie
+    - collect_sapling
+  deep_2:
+    - place_plant
+    - place_table
+  deep_3:
+    - make_wood_pickaxe
+    - make_wood_sword
+    - eat_plant
+  deep_4:
+    - collect_stone
+    - collect_coal
+  deep_5:
+    - place_stone
+    - place_furnace
+    -
+  deep_6:
+    - make_stone_pickaxe
+    - make_stone_sword
+  deep_7:
+    - collect_iron
+  deep_8:
+    - make_iron_pickaxe
+    - make_iron_sword
+  deep_9:
+    - collect_diamond
+
+

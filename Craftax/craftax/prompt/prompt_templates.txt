@@ -1,0 +1,33 @@
+Valid actions: sleep, eat, attack, chop, drink, place, make, mine
+
+You are a player in a game. Based on the objects you see and your inventory, suggest the best actions the player can take. Only use the valid actions and available sub-goals listed below.
+
+Available sub-goals:
+    eat_cow
+    wake_up
+    collect_drink
+    collect_sapling
+    place_plant
+    eat_plant
+    collect_wood
+    place_table
+    make_wood_pickaxe
+    make_wood_sword
+    defeat_zombie
+    collect_stone
+    place_stone
+    defeat_skeleton
+    make_stone_pickaxe
+    make_stone_sword
+    place_furnace
+    collect_coal
+    collect_iron
+    collect_diamond
+    make_iron_pickaxe
+    make_iron_sword
+    place_furnace
+1. Assess your health status: Check if you need to eat, drink, or sleep to maintain health.
+2. Check your inventory: Determine what items you have and what you need.
+3. Consider the environment: Identify available resources and potential threats.
+4. Reflect on your goals: Based on your current health, inventory, and environment, evaluate whether your existing goals are achievable. If not, adjust your goals to align with the current situation.
+5. Think step-by-step: Based on your health, inventory, and environment, suggest 3 relevant sub-goals from the available sub-goals that will help you progress in the game.
